@@ -7,18 +7,27 @@ $m = \Delta y / \Delta x$ <br/>
 m <= 1<br/>
 ## 算法内容
 ![image](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/1f26991b-bb8a-4db1-a97f-ad0efd52956c)<br/>
+### 判断条件：
 假设直线方程为f(x)=m*x+b<br/>
 则 
 $d1=m(x_k+1)+b-y_k$<br/>
 $d2=y_k+1-m(x_k+1)-b$<br/>
 $d1-d2=2m(x_k+1)+2b+2y_k-1$<br/>
 d1-d2判断在何处draw，将上式左右乘Δx并设为 $p_k$ <br/>
-$p_k=\Delta x(d1-d2)=2\Delta y(x_K+1)+2b\Delta x+2y_k\Delta x-\Delta x$<br/>
+$p_k=\Delta x(d1-d2)=2\Delta y(x_k+1)+2b\Delta x+2y_k\Delta x-\Delta x$<br/>
 $=2\Delta y x_k+2b\Delta x+c (c=2\Delta y +2b\Delta x -\Delta x)$<br/>
-可知**递推公式**为：<br/>
+可知：<br/>
 若 $p_k$ <=0 $y_{k+1}=y_k$<br/>
 若 $p_k$ >0 $y_{k+1}=y_k+1$<br/>
-初值 $p_0$ 推导：<br/>
+### $p_k$ 递推公式推导：<br/>
+$p_{k+1}=2\Delta y x_{k+1} + 1-2 y_{k+1} \Delta x+c$<br/>
+故 $p_{k+1} - p_{k} = (x_{k+1} - x_{k})2 \Delta y - (y_{k+1} - y_{k})2 \Delta x$<br/>
+因为 $x_{k+1} = x_{k}+1$<br/>
+$p_{k+1} - p_{k} = 2 \Delta y - 2(y_{k+1} - y_{k}) \Delta x$<br/>
+将之前的结论代入<br/>
+若 $p_k$ <=0 $y_{k+1}=y_k$ , $p_{k+1} = p_{k} + 2 \Delta y $<br/>
+若 $p_k$ >0 $y_{k+1}=y_k+1$ , $p_{k+1} = p_{k} + 2 \Delta y -2 \Delta x$<br/>
+### 初值 $p_0$ 推导：<br/>
 $d1=m(x_0+1)+b-y_0 = m$<br/>
 $d2=y_0+1-m(x_0+1)-b = 1-m$<br/>
 $d1-d2=2m-1$<br/>
@@ -102,3 +111,9 @@ void line(int x0, int y0, int x1, int y1,HDC hdc, int r, int g, int b) {
 
 }
 ````
+## 参考
+https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm <br/>
+https://github.com/ssloy/tinyrenderer/wiki/Lesson-1:-Bresenham%E2%80%99s-Line-Drawing-Algorithm <br/>
+https://zhuanlan.zhihu.com/p/106155534 <br/>
+https://blog.csdn.net/qq_41883085/article/details/102706471 <br/>
+https://blog.csdn.net/ShenDW818/article/details/88669209 <br/>
