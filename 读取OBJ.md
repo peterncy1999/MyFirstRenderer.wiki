@@ -93,4 +93,8 @@ Model::~Model() {}
 
 ````
 ### 效果
-使用
+使用之前的Bresenham直线算法对tinyrenderer里的obj绘制（注意坐标变换，我用的窗口左上角为0，0）
+![3e77b832d0c2df9855c828baa574c91](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/e1557ed3-bc6e-4d2b-87c5-89ccfe13b640)
+### 参考
+https://github.com/ssloy/tinyrenderer/tree/f6fecb7ad493264ecd15e230411bfb1cca539a12
+https://en.wikipedia.org/wiki/Wavefront_.obj_file
