@@ -84,3 +84,7 @@ void triangle_barycentric(Vec3f* vertex, float* zbuffer, int height, int width, 
 纹理映射时踩了许多坑，经过半天痛苦debug，发现是取整带来的错误，一定要注意在哪一步进行取整
 ### 效果
 ![c162672915630b59290b6595a142eba](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/24ae371c-b9ec-41ad-8839-22b72b9324a9)
+### 参考
+https://en.wikipedia.org/wiki/Truevision_TGA<br/>
+https://github.com/ssloy/tinyrenderer/wiki/Lesson-3:-Hidden-faces-removal-(z-buffer)
+
