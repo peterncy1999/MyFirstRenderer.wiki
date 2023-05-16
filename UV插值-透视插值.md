@@ -8,7 +8,8 @@ UV插值：<br/>
 虽然正面看没什么问题<br/>
 ![39ab73d28587f8b622feefa3c09d7ae](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/399141c3-1d5b-4e70-b298-d0a698f71eb9)<br/>
 但是转下相机......<br/>
-![1684246444321](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/f832afec-b6fd-4ea8-872c-2ed155531596)
+![1684246444321](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/f832afec-b6fd-4ea8-872c-2ed155531596)<br/>
 明显不对，这是因为我们是在屏幕空间进行的插值<br/>
-
+###参考
+https://zhuanlan.zhihu.com/p/403259571<br/>
 
