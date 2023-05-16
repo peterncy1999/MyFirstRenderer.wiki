@@ -11,6 +11,10 @@ UV插值：<br/>
 ![1684246444321](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/f832afec-b6fd-4ea8-872c-2ed155531596)<br/>
 明显不对，这是因为我们是在屏幕空间进行的插值<br/>
 透视插值的相关分析在[这篇文章](https://zhuanlan.zhihu.com/p/403259571)里写的非常清晰<br/>
+其中的z值我使用的是MV变换后的z<br/>
+校正后效果：<br/>
+![1684248683689](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/d98fdd7a-8ed7-4077-87cb-1157bb04c20e)
+
 ### 参考
 https://zhuanlan.zhihu.com/p/403259571<br/>
 
