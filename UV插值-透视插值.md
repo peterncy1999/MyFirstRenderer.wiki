@@ -5,4 +5,10 @@
 UV插值：<br/>
 ![ed740bdefdf248ce8bcc2b2770a45fc](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/68e4b812-666a-4404-ab93-e292ca1558ac)<br/>
 高下立判<br/>
+虽然正面看没什么问题<br/>
+![39ab73d28587f8b622feefa3c09d7ae](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/399141c3-1d5b-4e70-b298-d0a698f71eb9)<br/>
+但是转下相机......<br/>
+![1684246444321](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/f832afec-b6fd-4ea8-872c-2ed155531596)
+明显不对，这是因为我们是在屏幕空间进行的插值<br/>
+
 
