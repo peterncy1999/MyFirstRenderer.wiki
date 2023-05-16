@@ -5,3 +5,4 @@ Welcome to the MyFirstRenderer wiki!<br/>
 * [读取OBJ](https://github.com/peterncy1999/MyFirstRenderer/wiki/%E8%AF%BB%E5%8F%96OBJ)
 * [光栅化](https://github.com/peterncy1999/MyFirstRenderer/wiki/%E5%85%89%E6%A0%85%E5%8C%96)
 * [Zbuffer 纹理映射](https://github.com/peterncy1999/MyFirstRenderer/wiki/Zbuffer-%E7%BA%B9%E7%90%86%E6%98%A0%E5%B0%84)
+* [MVP变换](https://github.com/peterncy1999/MyFirstRenderer/wiki/Zbuffer-%E7%BA%B9%E7%90%86%E6%98%A0%E5%B0%84)
