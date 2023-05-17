@@ -7,3 +7,4 @@ Welcome to the MyFirstRenderer wiki!<br/>
 * [Zbuffer 纹理映射](https://github.com/peterncy1999/MyFirstRenderer/wiki/Zbuffer-%E7%BA%B9%E7%90%86%E6%98%A0%E5%B0%84)
 * [MVP变换](https://github.com/peterncy1999/MyFirstRenderer/wiki/MVP%E5%8F%98%E6%8D%A2)
 * [UV插值-透视插值](https://github.com/peterncy1999/MyFirstRenderer/wiki/UV%E6%8F%92%E5%80%BC-%E9%80%8F%E8%A7%86%E6%8F%92%E5%80%BC)
+* [Blinn-Phong光照](https://github.com/peterncy1999/MyFirstRenderer/wiki/Blinn-Phong%E5%85%89%E7%85%A7)
