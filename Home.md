@@ -8,3 +8,4 @@ Welcome to the MyFirstRenderer wiki!<br/>
 * [MVP变换](https://github.com/peterncy1999/MyFirstRenderer/wiki/MVP%E5%8F%98%E6%8D%A2)
 * [UV插值-透视插值](https://github.com/peterncy1999/MyFirstRenderer/wiki/UV%E6%8F%92%E5%80%BC-%E9%80%8F%E8%A7%86%E6%8F%92%E5%80%BC)
 * [Blinn-Phong光照](https://github.com/peterncy1999/MyFirstRenderer/wiki/Blinn-Phong%E5%85%89%E7%85%A7)
+* [光照贴图+法线贴图](https://github.com/peterncy1999/MyFirstRenderer/wiki/%E5%85%89%E7%85%A7%E8%B4%B4%E5%9B%BE-%E6%B3%95%E7%BA%BF%E8%B4%B4%E5%9B%BE)
