@@ -155,5 +155,6 @@ void Render::renderobj(const char* filename, std::vector<std::string> texname, i
 ````
 上面代码主要是算diffuse 和 spec<br/>
 ambient我在光栅化时直接加的，加了0.1<br/>
+修改：发现个bug，光源坐标设定的是世界坐标，所以只要V变换就行了，已修改<br/>
 ### 效果
 ![8b4ab3382751ebfc7c469cd08a16722](https://github.com/peterncy1999/MyFirstRenderer/assets/37617739/dc864700-e124-4923-894f-357102981082)
