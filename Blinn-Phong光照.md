@@ -101,7 +101,7 @@ void Render::renderobj(const char* filename, std::vector<std::string> texname, i
 		
 		////light_calculate
 
-		Vec3f light_pos_new = Vec3f((trans[1] * trans[0] * Vec4f(light_pos, 1)).x, (trans[1] * trans[0] * Vec4f(light_pos, 1)).y, (trans[1] * trans[0] * Vec4f(light_pos, 1)).z);
+		Vec3f light_pos_new = Vec3f((trans[1] * Vec4f(light_pos, 1)).x, (trans[1] *  Vec4f(light_pos, 1)).y, (trans[1] *  Vec4f(light_pos, 1)).z);
 		//std::cout << light_pos.x << ", " << light_pos.y << ", " << light_pos.z << std::endl;
 		Vec3f light_dir[3] = { light_pos_new - world_coords_afterview[0], light_pos_new - world_coords_afterview[1] , light_pos_new - world_coords_afterview[2] };
 		Vec3f observe_dir[3] = {world_coords_afterview[0] * -1 ,world_coords_afterview[1] * -1 ,world_coords_afterview[2] * -1 };
