@@ -1,6 +1,6 @@
 
 用wiki记录一下学习与构建过程<br/>
-这wiki顺序乱排，以下为编写时的顺序
+github这wiki默认排序不是时间，以下为编写时的顺序
 * [Bresenham直线算法](https://github.com/peterncy1999/MyFirstRenderer/wiki/Bresenham%E7%9B%B4%E7%BA%BF%E7%AE%97%E6%B3%95)
 * [读取OBJ](https://github.com/peterncy1999/MyFirstRenderer/wiki/%E8%AF%BB%E5%8F%96OBJ)
 * [光栅化](https://github.com/peterncy1999/MyFirstRenderer/wiki/%E5%85%89%E6%A0%85%E5%8C%96)
